@@ -1,0 +1,6 @@
+interface:
+  display_name: "深化任务"
+  short_description: "保持任务范围，补足专业方法、原始依据和可检验的完成标准"
+  default_prompt: "用 $sharpen 把这段任务改写得更专业、更容易验收。"
+policy:
+  allow_implicit_invocation: false

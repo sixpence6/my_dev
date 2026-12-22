@@ -1,0 +1,6 @@
+interface:
+  display_name: "工程改进"
+  short_description: "根据返工或验证困难定位原因，评估预防措施并按委托实测效果"
+  default_prompt: "用 $improve 复盘这次返工，给出最值得尝试的改进。"
+policy:
+  allow_implicit_invocation: false

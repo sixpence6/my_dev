@@ -1,0 +1,6 @@
+interface:
+  display_name: "交付计划"
+  short_description: "把已确认的目标拆成可验收的里程碑和工单，明确直接依赖与阻塞"
+  default_prompt: "用 $plan 将本轮目标整理成本地计划和工单草稿。"
+policy:
+  allow_implicit_invocation: false

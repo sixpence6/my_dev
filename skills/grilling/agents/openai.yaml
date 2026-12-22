@@ -1,0 +1,6 @@
+interface:
+  display_name: "决策访谈"
+  short_description: "围绕具体场景分轮讨论分歧与取舍，默认在对话中总结，不写文件"
+  default_prompt: "用 $grilling 帮我梳理这个想法，逐轮确认关键取舍。"
+policy:
+  allow_implicit_invocation: false

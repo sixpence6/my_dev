@@ -1,0 +1,6 @@
+interface:
+  display_name: "验证"
+  short_description: "从实际入口核对预期，给出通过、行为偏差或验证受阻的证据"
+  default_prompt: "用 $verify 检查这个行为是否符合验收要求。"
+policy:
+  allow_implicit_invocation: false

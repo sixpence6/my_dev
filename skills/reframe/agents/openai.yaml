@@ -1,0 +1,6 @@
+interface:
+  display_name: "重构问题"
+  short_description: "从已有描述中辨别问题，引入有用的专业概念，重述原始需求"
+  default_prompt: "用 $reframe 帮我换个角度理解这个想法。"
+policy:
+  allow_implicit_invocation: false

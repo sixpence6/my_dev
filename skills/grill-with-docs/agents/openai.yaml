@@ -1,0 +1,6 @@
+interface:
+  display_name: "带文档访谈"
+  short_description: "分轮讨论项目取舍，每轮将已确认的共识增量写入相关本地文档"
+  default_prompt: "用 $grill-with-docs 讨论这个方案，逐轮记录我们确认的结论。"
+policy:
+  allow_implicit_invocation: false
