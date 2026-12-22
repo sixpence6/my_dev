@@ -6,7 +6,7 @@ disable-model-invocation: true
 
 # 工程设计
 
-沿用本轮目标和已有决定，包括 `$grilling` 已确认的结论。仍有影响体验、成本、业务规则或架构的取舍时，接着这场[访谈](../grilling/references/interview.md)讨论。局部可逆细节按项目约定处理。按需参考以下指南。
+按[适用范围](../dev/references/documents.md)核对已有决定，仅标明本轮取代的条款。沿用本轮目标和仍有效的决定，包括 `$grilling` 已确认的结论。仍有影响体验、成本、业务规则或架构的取舍时，接着这场[访谈](../grilling/references/interview.md)讨论。局部可逆细节按项目约定处理。按需参考以下指南。
 
 - 方向有歧义时借用 [reframe](../reframe/SKILL.md) 澄清问题，目标清楚但缺少判断依据时借用 [sharpen](../sharpen/SKILL.md) 补齐验收方法。
 - [产品与交互](references/product.md)适用于明确用户任务、边界和界面反馈。复杂项目跨会话接续时可用[决策地图](references/map.md)。
