@@ -6,6 +6,8 @@ disable-model-invocation: true
 
 # 审查
 
+> **原则** 对照验收依据审查实际差异，默认只读，参与过实现就标自查。
+
 确定比较基线、候选改动和[适用于目标版本的验收依据](../dev/references/documents.md)，纳入相关新增文件，区分无关改动。无法辨明目标时只澄清影响结论的范围。说明审查者是否参与实现，参与过就标明自查。
 
 对照需求检查遗漏、越界和失败路径。对照项目约定检查接口兼容、数据归属和集成回归。按改动关注[模块边界](../design/references/architecture.md)、[测试能否发现行为偏差](../implement/references/testing.md)或[数据隔离与共享](references/data-boundaries.md)。

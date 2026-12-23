@@ -1,6 +1,6 @@
 interface:
-  display_name: "开发导航"
-  short_description: "根据项目现状推荐下一步，按已获委托衔接必要的工程阶段"
-  default_prompt: "用 $dev 看看项目现在进展如何，建议我下一步做什么。"
+  display_name: "Dev 软件工程助手"
+  short_description: "按委托理解目标和工程现状，协调设计、实施、验证与交付"
+  default_prompt: "$dev"
 policy:
   allow_implicit_invocation: false
