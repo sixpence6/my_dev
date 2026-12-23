@@ -7,6 +7,8 @@ Dev 是一套面向 Codex 和 Pi 的中文软件工程 Skill 套件。dev 是总
 | 目标 | 调用入口 |
 | --- | --- |
 | 查看项目进展并判断下一步 | [dev](skills/dev/SKILL.md) |
+| 比较可操作的方案 | [prototype](skills/prototype/SKILL.md) |
+| 设计界面并检查渲染效果 | [frontend-design](skills/frontend-design/SKILL.md) |
 | 初始化或补齐项目协作环境 | [init](skills/init/SKILL.md) |
 | 讨论产品需求、交互或技术取舍 | [design](skills/design/SKILL.md) |
 | 将目标拆成里程碑和工单 | [plan](skills/plan/SKILL.md) |

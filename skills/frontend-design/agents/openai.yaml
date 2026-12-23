@@ -1,0 +1,6 @@
+interface:
+  display_name: "前端设计"
+  short_description: "围绕用户任务设计页面布局、视觉层级和交互，并检查实际渲染效果。"
+  default_prompt: "$frontend-design"
+policy:
+  allow_implicit_invocation: false

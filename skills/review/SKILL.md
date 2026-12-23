@@ -12,6 +12,8 @@ disable-model-invocation: true
 
 对照需求检查遗漏、越界和失败路径。对照项目约定检查接口兼容、数据归属和集成回归。按改动关注[模块边界](../design/references/architecture.md)、[测试能否发现行为偏差](../implement/references/testing.md)或[数据隔离与共享](references/data-boundaries.md)。
 
+界面变化按[视觉审查](../frontend-design/references/visual.md)核对当前渲染。指出影响任务的具体问题，单列审美建议，保持只读。
+
 核实已有证据对应当前改动，按风险用项目验证 Skill 或实际入口补测。默认保持工作区、暂存区和提交历史不变。会改写项目的检查可在隔离副本运行。
 
 按影响排序报告成立的问题，给出文件与行号、触发条件、预期、实际影响和证据。区分已证实的缺陷与尚待验证的风险。无发现时说明覆盖和缺口。
