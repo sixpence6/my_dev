@@ -6,11 +6,12 @@ import yaml
 
 
 HANDOFFS = {
-    "dev": {"explore", "grilling", "design", "plan", "implement", "verify", "review", "improve"},
+    "dev": {"init", "explore", "grilling", "design", "plan", "implement", "verify", "review", "improve"},
     "explore": {"grilling"},
-    "design": {"grilling", "plan", "implement"},
-    "plan": {"grilling", "design", "implement"},
-    "implement": {"explore", "grilling", "design", "plan", "verify"},
+    "init": {"design", "grilling", "verify"},
+    "design": {"init", "grilling", "plan", "implement"},
+    "plan": {"init", "grilling", "design", "implement"},
+    "implement": {"init", "explore", "grilling", "design", "plan", "verify"},
     "verify": {"grilling", "review", "improve"},
     "review": {"grilling", "implement", "verify", "improve"},
     "improve": {"verify"},
@@ -21,6 +22,8 @@ REQUIRED_LINKS = {
     for name, targets in HANDOFFS.items()
 }
 REQUIRED_LINKS["grilling/SKILL.md"] = {"grilling/references/interview.md"}
+REQUIRED_LINKS["design/SKILL.md"].add("design/references/architecture.md")
+REQUIRED_LINKS["init/SKILL.md"].add("init/references/workspace.md")
 REQUIRED_LINKS["plan/SKILL.md"].add("plan/references/slicing.md")
 
 

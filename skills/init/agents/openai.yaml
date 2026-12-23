@@ -1,6 +1,6 @@
 interface:
   display_name: "工程初始化"
-  short_description: "检查项目现有约定，补齐工作区、工程环境或项目验证入口"
-  default_prompt: "用 $init 检查现有项目并补齐本地协作入口。"
+  short_description: "按设计搭建并验证工程骨架，复用已有配置，只补齐必要能力"
+  default_prompt: "用 $init 按已确认的设计搭建最小工程骨架并验证启动入口。"
 policy:
   allow_implicit_invocation: false

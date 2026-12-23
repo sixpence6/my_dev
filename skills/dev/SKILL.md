@@ -44,7 +44,9 @@ disable-model-invocation: true
 
 只委托某个环节就直接读对应入口，在该范围内收尾。开发委托按下面的条件决定下一步。
 
-- 对齐后，新产品、完整业务功能、界面重设计和复杂架构调整先读 [design](../design/SKILL.md)，把共识落实到行为与验收。已有适用设计就复用。明确小改和恢复既定行为的修复通常跳过设计。
+- 对齐后，新建项目、完整业务功能、界面重设计，或涉及模块边界、数据归属、公共契约、部署方式变化时，先读 [design](../design/SKILL.md)，把共识落实到行为与验收。已有适用设计就复用。明确小改和恢复既定行为的修复通常跳过设计。
+- 新项目先明确首条业务路径的技术选型与架构约束，存量项目只设计变化部分。受托开发且缺少可运行骨架或必要工程能力时，读 [init](../init/SKILL.md) 搭建并验证。已有能力够用就跳过。用户要求先看计划或搭建依赖拆分时先规划，确认前不搭建。
+- 初始化通过后继续原委托，未通过或受阻时只暂停依赖它的任务。
 - 目标与验收清楚后，需要分阶段交付、协调直接依赖或拆工单时读 [plan](../plan/SKILL.md)。已有适用且确认的计划就照用。单个可验收结果即使涉及多个文件也不用额外拆分。
 - 受托开发且当前工作已具备条件才读 [implement](../implement/SKILL.md)。遇到新分歧只重开受影响的决定。
 
@@ -54,7 +56,7 @@ disable-model-invocation: true
 - 拿到实测结果后，若用户或项目要求审查，或改动涉及权限、数据迁移、公共契约、跨模块回归风险或难以回退，就读 [review](../review/SKILL.md)。其他低风险局部调整核对差异即可。
 - 验证和必要审查收尾后，汇总证据判断一次。明确委托复盘、同类问题复发、严重失误或关键漏检才读 [improve](../improve/SKILL.md)。
 
-工程条件缺失时用 [init](../init/SKILL.md)，记录访谈用 [grill-with-docs](../grill-with-docs/SKILL.md)。需要辨明问题或补齐衡量标准时用 [reframe](../reframe/SKILL.md) 或 [sharpen](../sharpen/SKILL.md)。界面设计用 [frontend-design](../frontend-design/SKILL.md)，获准试做比较时用 [prototype](../prototype/SKILL.md)。
+记录访谈用 [grill-with-docs](../grill-with-docs/SKILL.md)。需要辨明问题或补齐衡量标准时用 [reframe](../reframe/SKILL.md) 或 [sharpen](../sharpen/SKILL.md)。界面设计用 [frontend-design](../frontend-design/SKILL.md)，获准试做比较时用 [prototype](../prototype/SKILL.md)。
 
 ## 交付
 
