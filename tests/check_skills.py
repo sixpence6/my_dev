@@ -5,9 +5,30 @@ from pathlib import Path
 import yaml
 
 
+HANDOFFS = {
+    "dev": {"grilling", "design", "plan", "implement", "verify", "review", "improve"},
+    "design": {"grilling", "plan", "implement"},
+    "plan": {"grilling", "design", "implement"},
+    "implement": {"grilling", "design", "plan", "verify"},
+    "verify": {"grilling", "review", "improve"},
+    "review": {"grilling", "implement", "verify", "improve"},
+    "improve": {"verify"},
+}
+
+REQUIRED_LINKS = {
+    f"{name}/SKILL.md": {f"{target}/SKILL.md" for target in targets}
+    for name, targets in HANDOFFS.items()
+}
+REQUIRED_LINKS["grilling/SKILL.md"] = {"grilling/references/interview.md"}
+REQUIRED_LINKS["plan/SKILL.md"].add("plan/references/slicing.md")
+
+
 def check(root):
     root = root.resolve()
     entries = set(root.glob("*/SKILL.md"))
+    for src in REQUIRED_LINKS:
+        if root / src not in entries:
+            raise ValueError(f"Missing entry: {src}")
     pending = [root / "dev/SKILL.md"]
     seen = set()
     while pending:
@@ -27,10 +48,16 @@ def check(root):
                 raise ValueError(f"Bad metadata: {path}")
             if meta["disable-model-invocation"] is not True or ui["policy"]["allow_implicit_invocation"] is not False:
                 raise ValueError(f"Expected explicit invocation: {path}")
+        targets = set()
         for link in re.findall(r"\]\(([^)]+)\)", source):
             target = link.split("#")[0]
             if target and "://" not in target:
-                pending.append((path.parent / target).resolve())
+                targets.add((path.parent / target).resolve())
+        origin = path.relative_to(root).as_posix()
+        missing = {dest for dest in REQUIRED_LINKS.get(origin, ()) if root / dest not in targets}
+        if missing:
+            raise ValueError(f"Missing handoff from {origin}: {sorted(missing)}")
+        pending.extend(targets)
     if entries - seen:
         raise ValueError(f"Unreachable skills: {entries - seen}")
     print(f"{root}: {len(entries)} skills, {len(seen)} reachable files")
