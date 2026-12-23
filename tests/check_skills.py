@@ -6,10 +6,11 @@ import yaml
 
 
 HANDOFFS = {
-    "dev": {"grilling", "design", "plan", "implement", "verify", "review", "improve"},
+    "dev": {"explore", "grilling", "design", "plan", "implement", "verify", "review", "improve"},
+    "explore": {"grilling"},
     "design": {"grilling", "plan", "implement"},
     "plan": {"grilling", "design", "implement"},
-    "implement": {"grilling", "design", "plan", "verify"},
+    "implement": {"explore", "grilling", "design", "plan", "verify"},
     "verify": {"grilling", "review", "improve"},
     "review": {"grilling", "implement", "verify", "improve"},
     "improve": {"verify"},

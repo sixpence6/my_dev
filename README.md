@@ -7,6 +7,7 @@ my_dev 是一套面向 Codex 和 Pi 的中文软件工程 Skill 套件。dev 是
 | 目标 | 调用入口 |
 | --- | --- |
 | 查看项目进展并判断下一步 | [dev](skills/dev/SKILL.md) |
+| 了解已有项目的现状和影响范围 | [explore](skills/explore/SKILL.md) |
 | 比较可操作的方案 | [prototype](skills/prototype/SKILL.md) |
 | 设计界面并检查渲染效果 | [frontend-design](skills/frontend-design/SKILL.md) |
 | 初始化或补齐项目协作环境 | [init](skills/init/SKILL.md) |
@@ -23,7 +24,7 @@ my_dev 是一套面向 Codex 和 Pi 的中文软件工程 Skill 套件。dev 是
 
 ## 增加需求时怎么选
 
-直接用 $dev 描述目标即可。它会根据当前缺口读取对应技能，已经谈妥的决定和适用的设计会沿用。
+直接用 $dev 描述目标即可。已有项目会先按任务规模了解相关现状，再根据当前缺口读取对应技能。已经谈妥的决定和适用的设计会沿用。
 
 - 需求开放时，$grilling 每轮讨论一个关键取舍。仅委托讨论时停在共识。
 - 新产品、完整业务功能、界面重设计和复杂架构调整由 $design 说明具体行为、边界和验收场景。需要分阶段交付或协调依赖时，$plan 再按结果拆分，确认后才形成正式计划。

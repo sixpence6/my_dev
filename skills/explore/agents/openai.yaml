@@ -1,0 +1,6 @@
+interface:
+  display_name: "项目探索"
+  short_description: "按任务范围查明已有项目的业务链路、约定、改动影响和验证入口"
+  default_prompt: "用 $explore 先了解这个已有项目与本次改动相关的现状。"
+policy:
+  allow_implicit_invocation: false
