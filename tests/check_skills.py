@@ -6,7 +6,10 @@ import yaml
 
 
 HANDOFFS = {
-    "dev": {"init", "explore", "grilling", "design", "plan", "implement", "verify", "review", "improve"},
+    "dev": {
+        "init", "explore", "grilling", "design", "plan", "implement", "verify", "review", "improve",
+        "frontend-design", "grill-with-docs", "prototype", "reframe", "sharpen",
+    },
     "explore": {"grilling"},
     "init": {"design", "grilling", "verify"},
     "design": {"init", "grilling", "plan", "implement"},
@@ -25,6 +28,8 @@ REQUIRED_LINKS["grilling/SKILL.md"] = {"grilling/references/interview.md"}
 REQUIRED_LINKS["design/SKILL.md"].add("design/references/architecture.md")
 REQUIRED_LINKS["init/SKILL.md"].add("init/references/workspace.md")
 REQUIRED_LINKS["plan/SKILL.md"].add("plan/references/slicing.md")
+for entry in ("dev", "improve"):
+    REQUIRED_LINKS[f"{entry}/SKILL.md"].add("improve/references/learning.md")
 
 
 def check(root):
