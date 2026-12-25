@@ -1,0 +1,104 @@
+造型与比例	三视图	Orthographic Views	正侧背、正侧顶、三面设定
+造型与比例	体块搭建	Form Blocking	起大形、搭大形、粗模、白模、大体块、Blockout
+造型与比例	剪影	Silhouette	只看黑影、外形辨识度、轮廓认不出来
+造型与比例	头身比	Head-to-Body Ratio	几头身、头太大、头身比例
+造型与比例	负形	Negative Space	负空间、轮廓间的空隙、胳膊和腰粘在一起
+造型与比例	造型语言	Shape Language	形状语言、形状风格、圆形和尖角
+造型与比例	视觉重心	Visual Weight Distribution	上重下轻、看着站不稳、视觉重量
+造型与比例	转台展示	Turntable	转一圈看、转台渲染、360度展示
+动漫角色与毛发	发束	Hair Clump	一绺头发、头发一块一块、头发像面条、块面头发
+动漫角色与毛发	发片	Hair Card	毛发卡片、发卡贴片、Hair Cards
+动漫角色与毛发	发际线	Hairline	头发长出来的位置、额头边界
+动漫角色与毛发	眼睑贴合	Eyelid Fit	眼皮穿眼球、闭眼漏白、眼皮贴眼球
+动漫角色与毛发	虹膜	Iris	眼珠彩色部分、彩色眼圈
+动漫角色与毛发	衣褶	Cloth Folds	布料褶皱、衣服像硬壳、衣纹
+动漫角色与毛发	服装分层	Garment Layering	衣服穿帮、内搭穿外套、叠穿
+动漫角色与毛发	实体化	Solidify	加厚度、单面变厚、衣服像纸、给面加厚
+硬表面与道具	硬表面建模	Hard Surface Modeling	机械建模、机甲外壳、硬表面
+硬表面与道具	倒角	Bevel	倒边、削边、棱角太尖、边缘圆一点、边角带一条高光
+硬表面与道具	圆角	Fillet	过渡圆弧、内角圆滑、圆弧过渡
+硬表面与道具	内插面	Inset Faces	内插、面往里缩一圈、插入面
+硬表面与道具	挤出	Extrude	拉出厚度、把面拉出来、挤压成型
+硬表面与道具	面板缝	Panel Line	刻线、装甲分件线、外壳接缝
+硬表面与道具	装配间隙	Clearance	活动余量、开合卡住、零件互相穿、装配缝隙
+硬表面与道具	铰链轴	Hinge Axis	合页轴、转轴、开盖的轴、盖子绕哪里转
+硬表面与道具	阵列	Array	重复排一圈、等距复制、环形阵列
+场景与模块	模块化套件	Modular Kit	拼装场景、模块化建筑、拼墙、可复用墙块
+场景与模块	网格吸附	Grid Snapping	吸格子、对齐网格、移动一格、拼接对不齐
+场景与模块	可平铺纹理	Tileable Texture	无缝贴图、四方连续、重复贴图有缝
+场景与模块	饰条贴图	Trim Sheet	Trim、装饰条贴图、一张图做很多边框
+场景与模块	顶点色	Vertex Color	顶点绘制、顶点上色、刷顶点颜色
+场景与模块	场景布置	Set Dressing	场景陈设、摆件、场景太空、生活痕迹
+场景与模块	穿插	Interpenetration	穿模、模型互相穿过去、东西陷进墙里
+场景与模块	深度冲突	Z-Fighting	共面闪烁、两张面打架、墙面一闪一闪、贴在一起闪
+雕刻与细分	高模	High-Poly Model	高精模、高多边形模型、雕刻源模
+雕刻与细分	低模	Low-Poly Model	低面数模型、游戏低模、低精模型
+雕刻与细分	细分曲面	Subdivision Surface	细分、SubD、加细分变圆、表面变光滑
+雕刻与细分	支撑线	Support Loop	卡线、支撑环线、加线保硬边
+雕刻与细分	折痕权重	Edge Crease	折痕、边折痕、细分不想变圆
+雕刻与细分	多级细分雕刻	Multiresolution Sculpting	多级雕刻、多分辨率、Multires
+雕刻与细分	体素重构	Voxel Remesh	体素重建、体素重网格、雕刻糊成一块
+雕刻与细分	减面	Decimation	减面数、简化网格、Decimate、面太多、面数太多、减少面数、面数变少、降低面数、面数降下来、减少多边形数量、简化模型
+拓扑与布线	拓扑	Topology	布线结构、网格连接、点线面怎么连
+拓扑与布线	重拓扑	Retopology	重拓、Retopo、重新布线、给雕刻模型重新走线
+拓扑与布线	布线走向	Edge Flow	走线、边流、布线方向、线怎么走
+拓扑与布线	循环边	Edge Loop	环线、边环、一圈边、循环线
+拓扑与布线	四边面	Quad	四边形面、四角面、全四边面
+拓扑与布线	多边面	N-gon	五边面、五边以上的面、N边面
+拓扑与布线	极点	Pole	多线汇聚点、五星点、三价点
+拓扑与布线	非流形几何	Non-Manifold Geometry	非流形、共边异常、一条边连三个面
+拓扑与布线	合并重合点	Merge by Distance	焊点、焊接顶点、重合顶点、双点
+拓扑与布线	三角化	Triangulation	三角剖分、转三角面、切三角
+法线与明暗	面法线	Face Normal	面朝向、法线翻了、翻面、面朝里
+法线与明暗	顶点法线	Vertex Normal	顶点朝向、点法线、法线方向
+法线与明暗	平滑着色	Smooth Shading	光滑着色、看不出小平面、Shade Smooth
+法线与明暗	平直着色	Flat Shading	平面着色、平直面、每个面一块颜色、Shade Flat
+法线与明暗	硬边	Hard Edge	锐边、标记锐边、阴影断开
+法线与明暗	加权法线	Weighted Normals	面积加权法线、大平面反光不平、倒角后大面有波纹
+法线与明暗	自定义法线	Custom Normals	编辑法线、修法线、手调法线、改脸部法线
+法线与明暗	背面剔除	Backface Culling	背面看不见、从里面看是透明的、单面消失
+UV 与贴图	贴图坐标	UV Coordinates	UV、UV坐标、纹理坐标
+UV 与贴图	UV 展开	UV Unwrapping	展UV、拆UV、摊平网格、拆贴图
+UV 与贴图	UV 接缝	UV Seam	标缝、切缝、贴图接缝、接缝线
+UV 与贴图	UV 岛	UV Island	UV壳、UV Shell、UV块、一块UV
+UV 与贴图	UV 拉伸	UV Stretching	贴图变形、格子被拉长、贴图拉伸、花纹被拉长
+UV 与贴图	纹素密度	Texel Density	TD、贴图清晰度不一致、每米像素数、一个清楚一个糊
+UV 与贴图	UV 排布	UV Packing	排UV、打包UV、摆UV、排岛
+UV 与贴图	UV 重叠	Overlapping UVs	叠UV、UV打架、贴图两边一样、镜像UV
+UV 与贴图	多块 UV 贴图	UDIM	多象限贴图、多张UV格、跨格贴图
+烘焙与材质	贴图烘焙	Texture Baking	烘焙、Bake、高模细节转低模、把细节烤上去
+烘焙与材质	投射笼	Bake Cage	Cage、烘焙笼子、投射距离、烘不到细节
+烘焙与材质	烘焙串色	Bake Projection Bleeding	烤到旁边的零件、烘焙投错面、串烘
+烘焙与材质	边缘扩展	Texture Dilation	扩边、贴图溢边、UV边缘白线、烘焙边距、Padding
+烘焙与材质	法线贴图	Normal Map	法线图、凹凸细节、假凹凸、凹凸反了
+烘焙与材质	环境光遮蔽	Ambient Occlusion	AO、环境遮挡、缝里压暗、角落发黑
+烘焙与材质	粗糙度	Roughness	磨砂感、反光太锐、粗糙度贴图
+烘焙与材质	金属度	Metallic	金属性、Metalness、金属遮罩
+烘焙与材质	通道打包	Channel Packing	通道合并、通道贴图、ORM、把几张灰度图塞一起
+动漫着色与描边	卡通渲染	Cel Shading	赛璐璐、二次元渲染、Toon Shading、三渲二色块
+动漫着色与描边	明暗分界线	Terminator	明暗交界线、亮暗分界、脸上阴影分界
+动漫着色与描边	渐变映射	Ramp Shading	Ramp、色阶贴图、色带、明暗分色
+动漫着色与描边	脸部阴影遮罩	Face Shadow Mask	脸部阴影贴图、面部阴影、脸上阴影很碎、脸部遮罩
+动漫着色与描边	反向外壳描边	Inverted Hull Outline	外扩描边、反壳描边、倒壳、黑边外壳
+动漫着色与描边	描边宽度遮罩	Outline Width Mask	线宽控制、粗细线、描边粗细、局部不描边
+动漫着色与描边	各向异性高光	Anisotropic Highlight	头发高光、发丝亮带、拉丝高光、长条反光
+动漫着色与描边	手绘贴图	Hand-Painted Texture	手绘材质、手画光影、手绘风
+绑定与形变	骨骼绑定	Rigging	绑骨、Rig、搭骨架、做控制器
+绑定与形变	静置姿势	Rest Pose	静止姿态、骨架初始姿势、静息姿势
+绑定与形变	蒙皮权重	Skin Weights	刷权重、骨骼权重、权重泄漏、抬手衣服跟着跑、错骨影响
+绑定与形变	关节塌陷	Joint Collapse	关节掉体积、弯胳膊时手肘瘪了、弯手肘会瘪、肩膀塌了、弯曲后变扁、手肘弯曲后塌陷、关节瘪进去、胳膊一弯就瘪
+绑定与形变	糖纸扭曲	Candy Wrapper Effect	拧糖纸、手腕拧成麻花、转手腕胳膊变细、扭转塌陷
+绑定与形变	扭转骨	Twist Bone	分摊扭转、扭曲骨、辅助扭转骨
+绑定与形变	形态键	Shape Key	形状键、Blend Shape、Blendshape、Morph Target、表情键
+绑定与形变	修正形态键	Corrective Shape Key	姿势修正、矫正形态键、Corrective Blendshape、关节补形
+绑定与形变	反向运动学	Inverse Kinematics	IK、逆向运动学、手掌锁在把手上
+游戏资产与交付	枢轴点	Pivot	轴心、旋转中心、门转起来会跑、转动中心、模型绕错地方转
+游戏资产与交付	对象原点	Object Origin	物体原点、本地零点、局部原点
+游戏资产与交付	挂点	Attachment Point	Socket、插槽、握点、武器挂点、装备挂接点
+游戏资产与交付	局部坐标系	Local Coordinate System	局部轴、本地坐标、Local Space、转轴方向
+游戏资产与交付	单位缩放	Unit Scale	比例不对、导入大了一百倍、导入特别小、尺寸换算
+游戏资产与交付	碰撞代理	Collision Proxy	简化碰撞网格、碰撞壳、代理碰撞体
+游戏资产与交付	细节层次	Level of Detail	LOD、远近换模、远处换低模、模型跳变
+游戏资产与交付	三角面预算	Triangle Budget	三角面数、面数预算、Tris、多少面
+游戏资产与交付	材质槽	Material Slot	材质插槽、材质分配、材质球位置
+游戏资产与交付	动画烘焙	Animation Baking	烘动作、烘成关键帧、把约束转关键帧

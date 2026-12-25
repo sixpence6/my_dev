@@ -8,7 +8,8 @@ import yaml
 HANDOFFS = {
     "dev": {
         "init", "explore", "grilling", "design", "plan", "implement", "verify", "review", "improve",
-        "frontend-design", "grill-with-docs", "prototype", "reframe", "sharpen",
+        "frontend-design", "grill-with-docs", "prototype", "reframe", "sharpen", "game-terms",
+        "modeler", "modeling-terms",
     },
     "explore": {"grilling"},
     "init": {"design", "grilling", "verify"},
@@ -18,6 +19,7 @@ HANDOFFS = {
     "verify": {"grilling", "review", "improve"},
     "review": {"grilling", "implement", "verify", "improve"},
     "improve": {"verify"},
+    "modeler": {"dev", "modeling-terms", "game-terms"},
 }
 
 REQUIRED_LINKS = {
@@ -25,9 +27,19 @@ REQUIRED_LINKS = {
     for name, targets in HANDOFFS.items()
 }
 REQUIRED_LINKS["grilling/SKILL.md"] = {"grilling/references/interview.md"}
+REQUIRED_LINKS["game-terms/SKILL.md"] = {"game-terms/references/terms.md", "game-terms/scripts/terms.py"}
+REQUIRED_LINKS["modeling-terms/SKILL.md"] = {
+    "modeling-terms/references/terms.md", "modeling-terms/scripts/terms.py", "game-terms/scripts/terms.py",
+}
+REQUIRED_LINKS["modeler/SKILL.md"].update(
+    f"modeler/references/{page}.md" for page in ("art", "production", "acceptance", "handoff")
+)
+REQUIRED_LINKS["dev/SKILL.md"].add("modeler/references/handoff.md")
 REQUIRED_LINKS["design/SKILL.md"].add("design/references/architecture.md")
 REQUIRED_LINKS["init/SKILL.md"].add("init/references/workspace.md")
 REQUIRED_LINKS["plan/SKILL.md"].add("plan/references/slicing.md")
+for entry in ("plan", "implement", "verify", "review"):
+    REQUIRED_LINKS[f"{entry}/SKILL.md"].add("plan/references/dispatch.md")
 for entry in ("dev", "improve"):
     REQUIRED_LINKS[f"{entry}/SKILL.md"].add("improve/references/learning.md")
 

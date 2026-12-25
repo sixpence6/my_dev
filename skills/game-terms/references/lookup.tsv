@@ -1,0 +1,331 @@
+类型与模式	角色扮演游戏	Role-Playing Game	RPG、角色扮演类、练级做任务
+类型与模式	动作角色扮演游戏	Action Role-Playing Game	ARPG、动作角色扮演、即时战斗加养成
+类型与模式	第一人称射击游戏	First-Person Shooter	FPS（类型）、FPS游戏、第一人称打枪
+类型与模式	第三人称射击游戏	Third-Person Shooter	TPS、背后视角打枪
+类型与模式	平台跳跃游戏	Platformer	Platform Game、平台跳跃、跳台过关
+类型与模式	即时战略游戏	Real-Time Strategy	RTS、即时战略、造兵打仗
+类型与模式	回合制	Turn-Based Gameplay	轮流行动、回合制战斗
+类型与模式	多人在线战术竞技	Multiplayer Online Battle Arena	MOBA、推塔对战、多人推线
+类型与模式	塔防	Tower Defense	TD、放塔守路
+类型与模式	牌组构筑	Deck-Building	卡组构筑、组牌、抽卡组套路
+类型与模式	开放世界	Open World	大世界、自由探索地图
+类型与模式	沙盒玩法	Sandbox Gameplay	沙盒、自由搭建、自由实验
+类型与模式	合作模式	Cooperative Play	Co-op、组队合作、双人合作
+类型与模式	玩家对战	Player versus Player	PvP、玩家打玩家、竞技对抗
+类型与模式	玩家对环境	Player versus Environment	PvE、打电脑、合作打怪
+类型与模式	非玩家角色	Non-Player Character	NPC、路人角色、任务人物
+玩法与系统	核心循环	Core Loop	反复做什么、玩一局的过程
+玩法与系统	游戏机制	Game Mechanic	玩法规则、怎么玩
+玩法与系统	胜利条件	Win Condition	怎么才算赢、通关条件
+玩法与系统	资源循环	Resource Loop	产出消耗、经济循环
+玩法与系统	风险与回报	Risk and Reward	高风险高收益、值不值得冒险
+玩法与系统	成长曲线	Progression Curve	升级节奏、变强速度
+玩法与系统	局外成长	Meta-progression	永久升级、死了保留升级
+玩法与系统	难度曲线	Difficulty Curve	越玩越难、难度陡增
+玩法与系统	随机种子	Random Seed	同一张随机地图、种子码
+玩法与系统	程序化生成	Procedural Generation	PCG、自动生成地图、随机地牢
+玩法与系统	背包溢出处理	Inventory Overflow Handling	背包满了、背包已满、背包满、物品栏满了、背包装不下、背包容量不足
+玩法与系统	掉落表	Loot Table	掉宝概率、爆率表
+玩法与系统	冷却时间	Cooldown	CD、技能转圈、等几秒才能再放
+玩法与系统	增益效果	Buff	加成、强化状态
+玩法与系统	减益效果	Debuff	负面状态、削弱状态
+玩法与系统	持续伤害	Damage over Time	DoT、持续掉血、中毒扣血
+关卡与空间	关卡白盒	Blockout	灰盒、Greybox、白模搭关、方块搭场景
+关卡与空间	玩家动线	Player Flow	游玩路线、玩家往哪走
+关卡与空间	地标	Landmark	认路标志、远处那座塔
+关卡与空间	视觉引导	Visual Guidance	引导视线、看一眼就知道去哪
+关卡与空间	视线	Line of Sight	LOS、能不能看见、直视路径
+关卡与空间	关卡节奏	Level Pacing	松紧节奏、战斗间歇
+关卡与空间	遭遇战	Encounter	一波战斗、战斗房
+关卡与空间	瓶颈点	Choke Point	狭窄路口、卡口、易守难攻
+关卡与空间	能力门槛	Ability Gate	获得技能才能过去、能力锁
+关卡与空间	捷径	Shortcut	开近路、单向门绕回来
+关卡与空间	检查点	Checkpoint	存档点、复活点、死了从这里开始
+关卡与空间	触发区	Trigger Volume	走进去就触发、感应区域
+关卡与空间	空气墙	Invisible Wall	隐形墙、看不见的墙
+关卡与空间	环境叙事	Environmental Storytelling	场景讲故事、不用台词交代
+操作与移动	游戏手感	Game Feel	操作手感、操作发飘、手感很黏、控制感
+操作与移动	土狼时间	Coyote Time	郊狼时间、离地宽限、跑出平台还能跳、刚走下平台、晚点跳、刚离开平台、从悬崖跑出去一点还能跳、踩空还能跳、掉下去还能跳、走出悬崖还能跳、晚按跳
+操作与移动	跳跃缓冲	Jump Buffer	跳跃预输入、Jump Buffering、落地前提前按跳、落地之前按跳、快落地按跳、一落地就跳
+操作与移动	二段跳	Double Jump	空中再跳、跳起来还能再跳一次
+操作与移动	可变跳高	Variable Jump Height	长按跳得高、短按小跳、按多久跳多高
+操作与移动	空中控制	Air Control	空中转向、半空调整落点
+操作与移动	贴墙滑落	Wall Slide	沿墙慢慢下滑、墙滑
+操作与移动	蹬墙跳	Wall Jump	墙跳、反墙跳
+操作与移动	冲刺	Dash	短距离突进、瞬间往前窜
+操作与移动	疾跑	Sprint	按住加速、持续快跑
+操作与移动	加速度	Acceleration	慢慢提速、起步太肉
+操作与移动	制动	Braking	松手还滑、刹车距离、停不住
+操作与移动	摇杆死区	Stick Dead Zone	手柄漂移、摇杆轻推不动
+操作与移动	输入缓冲	Input Buffer	指令缓存、预输入、提前按技能
+操作与移动	输入延迟	Input Latency	跟手性、按了半天才动、操作延迟、按了过一会才有反应
+操作与移动	按键重映射	Input Remapping	改键、自定义按键
+战斗与打击感	打击感	Hit Feedback	命中反馈组合、打起来没劲、打到像打空气
+战斗与打击感	命中停顿	Hit Stop	顿帧、卡肉、Hitstop、打中停一下、砍到怪顿一下、命中后停一下、打中画面一卡、打到停一瞬间
+战斗与打击感	受击硬直	Hit Stun	Hitstun、挨打动不了、僵直
+战斗与打击感	攻击前摇	Startup	抬手时间、出招准备
+战斗与打击感	有效帧	Active Frames	判定帧、伤害窗口
+战斗与打击感	攻击后摇	Recovery	收招时间、收刀不能动
+战斗与打击感	取消窗口	Cancel Window	取消后摇、动作打断时机
+战斗与打击感	攻击判定框	Hitbox	攻击框、打得到的范围
+战斗与打击感	受击判定框	Hurtbox	受击框、哪里会被打到
+战斗与打击感	无敌帧	Invincibility Frames	i-frames、翻滚免伤、短暂无敌
+战斗与打击感	霸体	Super Armor	不被打断、硬扛伤害
+战斗与打击感	击退	Knockback	打飞、向后弹开
+战斗与打击感	攻击预警	Attack Telegraph	红圈提示、地面预警、读招
+战斗与打击感	招架	Parry	弹反、精准格挡
+战斗与打击感	连击	Combo	连招、连续打击
+战斗与打击感	命中闪白	Hit Flash	受击闪烁、被打变白
+战斗与打击感	手柄震动	Controller Rumble	触觉反馈、手柄振动
+镜头与构图	第一人称视角	First-Person View	第一视角、从角色眼睛看
+镜头与构图	第三人称视角	Third-Person View	第三视角、能看到主角全身
+镜头与构图	越肩视角	Over-the-Shoulder View	过肩镜头、OTS、从肩膀后面看
+镜头与构图	俯视视角	Top-Down View	鸟瞰、从上往下看
+镜头与构图	等距视角	Isometric View	等轴测、斜四十五度看、斜俯视
+镜头与构图	正交投影	Orthographic Projection	平行投影、远近一样大
+镜头与构图	透视投影	Perspective Projection	近大远小、消失点
+镜头与构图	视场角	Field of View	FOV、视野角度、看得更宽
+镜头与构图	镜头跟随	Follow Camera	跟拍、镜头跟着人走
+镜头与构图	跟随阻尼	Camera Damping	平滑跟随、镜头慢半拍、镜头有惯性
+镜头与构图	镜头死区	Camera Dead Zone	摄影机死区、走几步镜头不动、走两步屏幕才动
+镜头与构图	镜头前瞻	Camera Lookahead	Look Ahead、前方多留空间、看清前面的路
+镜头与构图	冻帧	Freeze Frame	定格、画面定格、定格画面、画面冻结、冻结画面、停在一帧、定格在一瞬间
+镜头与构图	镜头震动	Camera Shake	屏幕震动、震屏、屏幕抖一下、镜头抖动、屏幕震一下
+镜头与构图	镜头避障	Camera Collision Avoidance	镜头穿墙、墙挡住角色
+镜头与构图	目标锁定	Target Lock-On	锁敌、锁定视角
+镜头与构图	推镜头	Dolly In	镜头推进、摄影机向前走
+镜头与构图	镜头变焦	Zoom	拉近画面、放大镜头
+镜头与构图	拉焦	Rack Focus	焦点转移、前面变糊后面变清楚
+镜头与构图	视差滚动	Parallax Scrolling	多层背景、远处动得慢、近景快远景慢、背景分层移动、人物和后面的山不同步移动
+场景美术与资产	美术风格	Art Direction	画风、风格统一、视觉基调
+场景美术与资产	氛围板	Mood Board	情绪板、参考图拼板
+场景美术与资产	剪影	Silhouette	只看轮廓、黑影也认得出
+场景美术与资产	明度层次	Value Structure	黑白灰、画面糊成一团、明暗分层
+场景美术与资产	前中后景	Foreground, Midground and Background	前景中景远景、画面没层次、空间纵深
+场景美术与资产	空气透视	Atmospheric Perspective	大气透视、远山发蓝、远处变淡、越远越灰
+场景美术与资产	场景布置	Set Dressing	场景陈设、摆件、场景太空
+场景美术与资产	模块化套件	Modular Kit	拼装建筑、可复用墙块
+场景美术与资产	低多边形风格	Low Poly	低模、棱角分明
+场景美术与资产	像素画	Pixel Art	像素风、点阵美术
+场景美术与资产	精灵图	Sprite	精灵、2D小人、二维图块
+场景美术与资产	精灵表	Sprite Sheet	雪碧图、动作分帧图
+场景美术与资产	瓦片地图	Tilemap	Tile Map、图块地图、格子铺地图
+场景美术与资产	自动拼接	Autotiling	自动铺砖、图块自动接边
+场景美术与资产	网格模型	Mesh	网格体、模型表面、顶点和面
+场景美术与资产	枢轴点	Pivot	轴心、旋转中心
+场景美术与资产	贴图坐标	UV Coordinates	UV、UV展开、贴图拉伸
+场景美术与资产	纹素密度	Texel Density	贴图精度不一致、有的糊有的清
+光照与天气	雾效	Fog	雾气蒙蒙、起雾、烟雾朦胧
+光照与天气	动态天气	Dynamic Weather	天气系统、晴天变下雨、乌云压过来
+光照与天气	主光	Key Light	主要光源、主灯
+光照与天气	补光	Fill Light	辅光、暗面太黑
+光照与天气	轮廓光	Rim Light	边缘光、勾边光、人物边缘亮一圈、物体边上亮了一圈、逆光金边、一圈亮光、轮廓亮边、边缘发亮
+光照与天气	环境光	Ambient Light	整体底光、阴影里也能看清
+光照与天气	平行光	Directional Light	方向光、太阳光
+光照与天气	点光源	Point Light	点光、灯泡照四周
+光照与天气	聚光灯	Spotlight	锥形光、手电筒光锥
+光照与天气	全局光照	Global Illumination	GI、间接反弹光、墙面反光染色
+光照与天气	烘焙光照	Baked Lighting	预计算光照、光照烘焙
+光照与天气	接触阴影	Contact Shadows	脚底没影、物体像在飘、落地阴影
+光照与天气	软阴影	Soft Shadows	影子边缘柔和、虚边阴影
+光照与天气	环境光遮蔽	Ambient Occlusion	AO、缝隙变暗、墙角压暗
+光照与天气	屏幕空间环境光遮蔽	Screen Space Ambient Occlusion	SSAO、屏幕空间遮蔽
+光照与天气	体积雾	Volumetric Fog	立体雾、灯光照亮雾、雾里有光、雾有厚度
+光照与天气	光束	Light Shafts	God Rays、耶稣光、丁达尔光束、阳光穿过树叶、一束一束的光、光从树叶缝里照下来、叶子缝里透出的阳光、树叶缝、树林里一束束、光柱、体积光束
+光照与天气	体积光照	Volumetric Lighting	体积光、空气里能看见光路、雾里面能看到光路、光照到雾里
+光照与天气	高度雾	Height Fog	贴地雾、低洼处起雾、山谷积雾
+光照与天气	距离雾	Distance Fog	远景雾、越远雾越浓
+光照与天气	天空盒	Skybox	天空背景、远处天空
+光照与天气	昼夜循环	Day-Night Cycle	白天变黑夜、日夜交替
+光照与天气	焦散	Caustics	水底光斑、水波光纹、泳池底闪动的光
+材质与着色	材质	Material	表面质感、材质球
+材质与着色	纹理	Texture	贴图、纹理图
+材质与着色	着色器	Shader	着色程序、材质效果代码
+材质与着色	基于物理的渲染	Physically Based Rendering	PBR、物理材质
+材质与着色	基础色	Base Color	Albedo、固有色、底色贴图
+材质与着色	粗糙度	Roughness	磨砂感、反光太清楚、湿漉漉
+材质与着色	金属度	Metallic	Metalness、金属感
+材质与着色	法线贴图	Normal Map	假凹凸、细节凹凸、表面纹路有立体感
+材质与着色	置换贴图	Displacement Map	位移贴图、真的凸起来
+材质与着色	自发光	Emission	Emissive、自己发亮、黑暗中发光、霓虹字亮起来
+材质与着色	菲涅耳效应	Fresnel Effect	掠射角反射、斜着看更亮、边缘反光
+材质与着色	折射	Refraction	玻璃扭曲、水里看弯了
+材质与着色	水面反射	Water Reflection	水面倒影、水中倒影、倒影扭曲、倒影随水波变形
+材质与着色	屏幕空间反射	Screen Space Reflections	SSR、屏幕空间倒影
+材质与着色	反射探针	Reflection Probe	环境反射采样、反射球
+材质与着色	贴花	Decal	弹孔、地面污渍、墙上涂鸦
+材质与着色	透明度裁剪	Alpha Clipping	Alpha Cutout、透明裁切、抠掉透明背景
+材质与着色	卡通渲染	Cel Shading	Toon Shading、赛璐璐、二次元色块
+材质与着色	描边	Outline	勾线、选中有外框、黑色轮廓线、边缘黑线、一圈黑线、外轮廓黑边、黑色描边
+后期处理与特效	视觉特效	Visual Effects	VFX、游戏特效、技能特效
+后期处理与特效	植被风动	Vegetation Wind Animation	风吹草动、草随风摇摆、树叶摇晃、风吹麦浪
+后期处理与特效	水面涟漪	Water Ripples	水波纹、踩水一圈圈散开、雨滴落水
+后期处理与特效	后期处理	Post-processing	全屏滤镜、后处理、画面特效
+后期处理与特效	泛光	Bloom	辉光、Glow、发光外溢、亮的地方晕开、灯牌周围发光、霓虹灯的光晕、亮边一圈光晕
+后期处理与特效	景深	Depth of Field	DOF、背景虚化、人物清楚背景模糊、背后的风景是糊的、前景糊掉、远处景色糊近处清楚
+后期处理与特效	动态模糊	Motion Blur	运动模糊、转镜头画面糊、运动拖影
+后期处理与特效	色彩分级	Color Grading	调色、电影色调、电影感、冷暖氛围
+后期处理与特效	颜色查找表	Look-Up Table	LUT、调色预设
+后期处理与特效	色调映射	Tone Mapping	高光压缩、亮部过曝
+后期处理与特效	自动曝光	Auto Exposure	眼适应、出洞先白后清楚
+后期处理与特效	暗角	Vignette	四角变黑、屏幕边缘压暗
+后期处理与特效	色差	Chromatic Aberration	色散、红蓝重影、边缘彩边
+后期处理与特效	胶片颗粒	Film Grain	胶片噪点、画面沙沙的
+后期处理与特效	镜头光晕	Lens Flare	镜头炫光、眩光光斑、对着太阳有光圈
+后期处理与特效	粒子系统	Particle System	粒子特效、漫天飞的小点、火星、飘尘
+后期处理与特效	粒子发射器	Particle Emitter	发射源、粒子从哪冒出来
+后期处理与特效	粒子爆发	Particle Burst	瞬发粒子、炸开一圈、一次喷出
+后期处理与特效	拖尾	Trail	刀光、剑光、挥刀有条光带、挥刀划出一条弧线、尾迹、身后拖着一道光
+后期处理与特效	残影	Afterimage	分身残像、冲刺留下几个人影
+后期处理与特效	溶解	Dissolve	消融、灰飞烟灭、从边缘碎掉
+后期处理与特效	热扭曲	Heat Distortion	热浪、火堆上方空气扭曲
+后期处理与特效	冲击波	Shockwave	扩散圆环、爆炸波纹、震荡波
+后期处理与特效	序列帧特效	Flipbook Animation	翻页动画、逐帧烟雾、特效序列帧
+角色与动画	骨骼绑定	Rigging	绑骨、骨架控制器
+角色与动画	蒙皮权重	Skin Weights	刷权重、关节变形、破皮
+角色与动画	关键帧	Keyframe	关键姿势、打关键帧
+角色与动画	缓动	Easing	先快后慢、缓入缓出、动得生硬
+角色与动画	动画状态机	Animation State Machine	动作切换、待机切跑步
+角色与动画	动画混合	Animation Blending	融合动作、动画过渡、走跑切换太突然
+角色与动画	混合空间	Blend Space	方向混合、多方向跑步
+角色与动画	根运动	Root Motion	根骨骼位移、动画带着人走
+角色与动画	反向运动学	Inverse Kinematics	IK、脚贴地、手贴住把手、脚踩在台阶上
+角色与动画	正向运动学	Forward Kinematics	FK、逐节旋转骨骼
+角色与动画	动画重定向	Animation Retargeting	跨骨架复用、动作迁移
+角色与动画	动画事件	Animation Event	动画通知、帧事件、脚步声对不上
+角色与动画	预备动作	Anticipation	蓄势、先蹲再跳
+角色与动画	跟随动作	Follow Through	惯性摆动、身体停了头发还在动
+角色与动画	挤压与拉伸	Squash and Stretch	Q弹、弹性形变、落地压扁
+角色与动画	布娃娃物理	Ragdoll Physics	布娃娃系统、身体软倒、摔下楼梯
+音频与空间听感	背景音乐	Background Music	BGM、背景配乐、游戏音乐
+音频与空间听感	音效	Sound Effect	SFX、效果音、动作声音
+音频与空间听感	环境声	Ambience	底噪氛围、环境音、背景声
+音频与空间听感	拟音	Foley	动作拟音、衣物摩擦、脚步细节
+音频与空间听感	空间音频	Spatial Audio	3D音效、听声辨位、声音有方向
+音频与空间听感	距离衰减	Distance Attenuation	离得越远越小声、声音传多远
+音频与空间听感	混响	Reverb	混响尾音、空旷感、山洞回音、脚步声随空间变化
+音频与空间听感	延迟效果	Delay	回声、重复几声、清楚的回音
+音频与空间听感	声音遮挡	Audio Occlusion	隔墙听起来闷、隔门降音
+音频与空间听感	音频总线	Audio Bus	混音分组、音频母线
+音频与空间听感	音量闪避	Ducking	音频闪避、背景音自动变小、说话时压低音乐、对话的时候音乐变小声
+音频与空间听感	交叉淡化	Crossfade	交叉渐变、声音无缝过渡
+音频与空间听感	循环点	Loop Point	无缝循环、循环有咔哒声
+音频与空间听感	自适应音乐	Adaptive Music	动态配乐、互动音乐、战斗音乐跟着变化
+界面与交互	用户界面	User Interface	UI、界面、菜单按钮
+界面与交互	用户体验	User Experience	UX、操作体验、用起来顺不顺
+界面与交互	抬头显示	Heads-Up Display	HUD、屏幕上的血条、小地图界面、常驻信息
+界面与交互	世界空间界面	World-Space UI	头顶血条、场景内界面、悬浮名字
+界面与交互	叙事内界面	Diegetic UI	剧情内界面、角色也能看到的界面
+界面与交互	提示气泡	Tooltip	工具提示、鼠标悬停说明、物品详情浮窗
+界面与交互	上下文提示	Contextual Prompt	交互提示、靠近显示按键、按E开门
+界面与交互	准星	Reticle	Crosshair、瞄准点、十字线
+界面与交互	命中标记	Hit Marker	命中十字、击中提示、准星反馈
+界面与交互	伤害飘字	Floating Damage Numbers	跳字、伤害数字往上飘
+界面与交互	焦点导航	Focus Navigation	手柄选菜单、键盘切按钮、焦点移动
+界面与交互	安全区域	Safe Area	安全区、刘海屏适配、按钮被边缘挡住
+界面与交互	新手引导	Onboarding	教程、第一次怎么玩、教学关
+界面与交互	无障碍设计	Accessibility	可访问性、辅助功能、色弱模式
+界面与交互	本地化	Localization	L10n、多语言适配、翻译后文字溢出
+程序、物理与智能体	游戏循环	Game Loop	主循环、每帧在干什么
+程序、物理与智能体	物理时间步	Physics Timestep	固定步长、物理帧、物理更新频率
+程序、物理与智能体	碰撞体	Collider	碰撞形状、碰撞盒、模型穿墙
+程序、物理与智能体	刚体	Rigid Body	刚体物理、能推倒的箱子
+程序、物理与智能体	碰撞层与掩码	Collision Layers and Masks	碰撞分组、谁能碰到谁、队友子弹穿过
+程序、物理与智能体	射线检测	Raycast	Ray Casting、射线投射、沿直线检测
+程序、物理与智能体	连续碰撞检测	Continuous Collision Detection	CCD、高速穿透、子弹穿墙
+程序、物理与智能体	有限状态机	Finite State Machine	FSM、状态切换、巡逻追击返回
+程序、物理与智能体	行为树	Behavior Tree	BT、AI决策树、行为优先级
+程序、物理与智能体	寻路	Pathfinding	自动找路、绕过障碍、路径规划
+程序、物理与智能体	导航网格	Navigation Mesh	NavMesh、可走区域、导航烘焙
+程序、物理与智能体	局部避障	Local Avoidance	互相让路、人群挤在一起
+程序、物理与智能体	仇恨值	Threat	Aggro、威胁值、怪打谁
+程序、物理与智能体	战争迷雾	Fog of War	未探索地图、视野外看不到敌人
+程序、物理与智能体	存档迁移	Save Migration	旧存档兼容、版本更新后读档
+程序、物理与智能体	客户端预测	Client-Side Prediction	联网移动不跟手、本地预测
+程序、物理与智能体	延迟补偿	Lag Compensation	网络延迟补偿、命中回溯、打中了却没算
+制作流程与交付	游戏引擎	Game Engine	引擎、游戏开发工具、做游戏的底层框架
+制作流程与交付	游戏设计文档	Game Design Document	GDD、游戏策划案、玩法说明书
+制作流程与交付	概念验证	Proof of Concept	PoC、技术可行性验证
+制作流程与交付	可玩原型	Playable Prototype	玩法样机、试玩原型、先试试好不好玩
+制作流程与交付	垂直切片	Vertical Slice	纵向切片、完整小样、最终品质样板关
+制作流程与交付	最小可行产品	Minimum Viable Product	MVP、最小可玩版本
+制作流程与交付	占位资源	Placeholder Asset	临时素材、占位图、程序美术
+制作流程与交付	资产管线	Asset Pipeline	资源管线、从美术软件到引擎、导入流程
+制作流程与交付	预制体	Prefab	预制件、可复用对象模板
+制作流程与交付	场景实例化	Scene Instantiation	生成实例、复用场景、刷出对象
+制作流程与交付	贝塔测试版	Beta Build	Beta、测试版本、Beta 测试
+制作流程与交付	构建	Build	打包、出包、可运行版本
+制作流程与交付	版本控制	Version Control	VCS、版本管理、回退改动
+制作流程与交付	验收条件	Acceptance Criteria	验收标准、怎样算做好、通过条件
+制作流程与交付	游戏试玩测试	Playtesting	试玩观察、找人试玩、可玩性测试
+制作流程与交付	质量保证	Quality Assurance	QA、质量保障、游戏测试
+制作流程与交付	最小复现	Minimal Reproduction	最简复现、稳定复现步骤
+制作流程与交付	回归测试	Regression Testing	回归验证、改坏旧功能、复测旧路径
+性能与优化	帧率	Frame Rate	FPS（性能）、Frames Per Second、每秒帧数、画面不流畅
+性能与优化	帧时间	Frame Time	毫秒每帧、帧耗时、掉帧尖峰
+性能与优化	帧时间稳定性	Frame Pacing	帧间隔不均、帧率高但不顺、画面一顿一顿
+性能与优化	性能分析器	Profiler	性能剖析、性能分析工具、卡在哪里
+性能与优化	绘制调用	Draw Call	Drawcall、DC、渲染提交次数
+性能与优化	批处理	Batching	合批、合并绘制
+性能与优化	多实例渲染	GPU Instancing	实例化渲染、批量画一样的树
+性能与优化	细节层次	Level of Detail	LOD、远处换低模、远近精度
+性能与优化	视锥剔除	Frustum Culling	画面外不画、视野外剔除
+性能与优化	遮挡剔除	Occlusion Culling	墙后不画、被挡住就不渲染
+性能与优化	过度绘制	Overdraw	重复绘制、透明粒子太多、同一像素反复画
+性能与优化	纹理图集	Texture Atlas	贴图集、合图、打图集
+性能与优化	多级渐远纹理	Mipmaps	Mipmap、多级纹理、远处纹理闪烁
+性能与优化	抗锯齿	Anti-Aliasing	AA、边缘锯齿、斜线有台阶
+性能与优化	垂直同步	Vertical Sync	VSync、画面撕裂、上下画面对不上
+性能与优化	对象池	Object Pool	复用子弹、对象复用、反复创建销毁
+性能与优化	异步加载	Asynchronous Loading	后台加载、加载时卡死
+性能与优化	场景流式加载	Level Streaming	分块加载、无缝大地图、地图边走边加载
+性能与优化	垃圾回收	Garbage Collection	GC、清理内存、周期性卡顿
+性能与优化	显存预算	Video Memory Budget	VRAM、显存占用、爆显存
+体素技术	体素	Voxel	体积元素、体积像素、三维像素、三维格子、体素单元
+体素技术	体素化	Voxelization	模型转体素、网格转体素、模型变成小方块
+体素技术	体素切割	Voxel Cutting	切体素、体素切开、切开体素模型、激光切开体素墙、体素切割技术
+体素技术	体素破坏	Voxel Destruction	体素破碎、体素损毁、打碎一小块、体素墙打个缺口
+体素技术	体素移除	Voxel Removal	挖掉体素、消除体素、用钻头钻洞、挖掉一小块
+体素技术	体素雕刻	Voxel Sculpting	体素雕塑、像捏泥巴、堆高和挖低
+体素技术	体素分辨率	Voxel Resolution	体素精度、体素大小、Voxel Size、切口锯齿、最小能挖多细
+体素技术	平滑体素	Smooth Voxels	平滑体素地形、光滑体素、体素表面没有方块
+体素技术	体素笔刷	Voxel Brush	挖掘笔刷、球形笔刷、方形笔刷、刷子改地形
+体素技术	体素区块	Voxel Chunk	体素分块、体素块、Voxel Block、分区更新
+程序化几何	实时网格切割	Runtime Mesh Slicing	Mesh Slicing、运行时网格切割、模型切割、一刀把模型切成两半、一刀把墙斜着切成两半
+程序化几何	平面切割	Plane Slicing	Plane Cut、平面裁切、任意角度切开、一刀斜切
+程序化几何	自由路径切割	Freeform Cutting	沿线切割、自由形状切割、自由切割、沿曲线切割、激光画个圆、在墙上画一个圆切下来
+程序化几何	重复切割	Repeated Slicing	递归切割、二次切割、连续切割、切下来的还能再切
+程序化几何	布尔运算	Boolean Operations	几何布尔运算、布尔操作、模型加减、并集交集差集
+程序化几何	布尔差集	Boolean Difference	Boolean Subtraction、布尔减法、减去一个形状、墙上挖圆洞、在墙上挖个洞
+程序化几何	构造实体几何	Constructive Solid Geometry	CSG、构建实体几何、几何体搭积木、用形状拼出模型
+程序化几何	切面封口	Mesh Capping	切面封闭、切口补面、断面封口、切开看到空壳、切开后里面是空的
+程序化几何	切面材质	Cap Material	断面材质、截面材质、切开露出木纹、切面纹理、切开后能看到木头里面的纹路
+程序化几何	动态网格重建	Dynamic Mesh Rebuilding	动态重建网格、运行时重新生成网格、局部重建网格、Runtime Mesh Regeneration
+程序化几何	有符号距离场	Signed Distance Field	SDF、带符号距离场、符号距离场、到表面的距离
+程序化几何	行进立方体算法	Marching Cubes	移动立方体算法、行军立方体算法、MC算法、体数据生成曲面
+程序化几何	重新网格化	Remeshing	重网格化、动态重网格化、Dynamic Remeshing、重划三角形
+物理破坏	物理破坏	Physics-Based Destruction	物理破碎、受力破坏、物理摧毁、砸碎物体、砍倒树木、砍树以后树干倒下来
+物理破坏	程序化碎裂	Procedural Fracturing	程序化破碎、算法碎裂、一锤砸成碎块、按规则生成碎片
+物理破坏	沃罗诺伊碎裂	Voronoi Fracture	Voronoi Fracturing、泰森多边形破碎、维诺破碎、沃罗诺伊破碎、沃罗诺伊分割破碎、不规则碎片、玻璃碎裂
+物理破坏	预碎裂	Pre-fracturing	预破碎、预先切碎、提前分块、预制裂缝
+物理破坏	破坏阈值	Damage Threshold	破碎阈值、断裂阈值、打多重才会碎、破坏门槛
+物理破坏	结构完整性	Structural Integrity	支撑检测、结构稳定性、承重判定、拆掉承重柱、失去支撑就倒塌、切掉桥墩桥面悬在半空
+物理破坏	连通性检测	Connectivity Detection	连通分量检测、Connected Components、是否连着、判断有没有切断
+物理破坏	悬空块分离	Floating Chunk Separation	孤岛分离、悬浮块脱落、分离悬空体素、切下来的部分会掉吗、切下来的掉下来、切下来的部分会不会掉下来、切断后自动掉下来、切掉底下上面掉下来
+物理破坏	刚体分离	Rigid Body Separation	分离为独立刚体、独立物理碎块、两半独立运动、切下来单独滚动、切下来的部分掉到地上还能滚动
+物理破坏	结构应力	Structural Stress	内部受力、承重处受力、应力集中
+物理破坏	锚定点	Anchor Point	锚点、固定支撑、固定端、地基固定
+物理破坏	碰撞体重建	Collider Rebuilding	碰撞网格更新、更新碰撞体、动态碰撞体重建、Collision Mesh Update、墙挖穿了人过不去、洞口还有空气墙
+物理破坏	碎片模拟	Debris Simulation	残骸物理、碎石飞溅、瓦砾滚动、碎片掉落
+物理破坏	连锁坍塌	Progressive Collapse	连续倒塌、渐进式倒塌、连锁倒塌、楼一层层塌下来
+物理破坏	连接图	Connection Graph	支撑关系图、碎块连接关系、破坏连接图
+动态环境	可破坏环境	Destructible Environment	Destructible Environments、环境破坏、场景破坏、可以拆墙、场景能破坏
+动态环境	可变形地形	Deformable Terrain	地形变形、动态地形、地面被砸出坑、地面凹陷
+动态环境	体素地形	Voxel Terrain	三维地形、体素世界、能挖穿的山、山里挖隧道、挖山洞
+动态环境	实时地形编辑	Runtime Terrain Editing	运行时地形编辑、边玩边改地形、地形实时修改
+动态环境	地形挖掘	Terrain Digging	采矿挖洞、挖地道、挖矿、挖坑、挖地洞、地面向下挖
+动态环境	地形雕刻	Terrain Sculpting	地形塑形、刷山坡、抬高地面、地面刷平
+动态环境	持久化破坏	Persistent Destruction	破坏持久化、保存破坏痕迹、读档后洞还在、重新进游戏墙还是破的
+动态环境	分层材质	Layered Materials	地层材质、内部材质、体积材质、材料分层、越挖越深材质不同、里面有不同矿层
+动态环境	物理交互	Physics Interaction	拾取碎块、搬运碎块、切下来的可以拿起来、物理搬运
+动态环境	可破坏地形	Destructible Terrain	地形破坏、地形开洞、炸穿地面、可以炸开地面

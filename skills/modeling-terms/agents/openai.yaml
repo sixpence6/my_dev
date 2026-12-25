@@ -1,0 +1,6 @@
+interface:
+  display_name: "建模词汇库"
+  short_description: "从造型和变形现象找建模术语，按分类查词，和 Dev 共享个人叫法"
+  default_prompt: "用 $modeling-terms 查一下「弯胳膊时手肘瘪了」，告诉我怎么描述给建模师。"
+policy:
+  allow_implicit_invocation: false

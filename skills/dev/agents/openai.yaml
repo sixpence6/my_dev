@@ -1,6 +1,6 @@
 interface:
   display_name: "Dev 软件工程助手"
-  short_description: "按委托理解目标和工程现状，协调设计、实施、验证与交付"
+  short_description: "用术语和白话确认开发目标，负责游戏策划与代码，和器灵共享建模词汇"
   default_prompt: "$dev"
 policy:
   allow_implicit_invocation: false

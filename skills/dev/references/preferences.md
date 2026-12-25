@@ -17,4 +17,10 @@
 
 支持篇幅 length（short、normal、detailed）、语言 language（zh、en、auto）、表达 tone（plain、formal、casual）、组织 order（conclusion、steps）。不支持的要求只在本轮遵循，说明未保存。简短也要保留关键风险和未验证事项。
 
-同机当前用户的记录在 `~/.dev-skills/preferences.json`。不写项目或发布目录。遇到并发冲突、损坏或写入失败立即停写。只允许用 show 核实当前记录，告知本轮可沿用、长期变更未成功。锁只由持有它的脚本释放。禁止按时间或进程列表推断锁已失效，禁止删除、重命名、覆盖锁或直接编辑记录。
+同机当前用户的记录在 `~/.dev-skills/preferences.json`。不写项目或发布目录。遇到并发冲突、损坏或写入失败立即停写。只允许用 show 核实当前记录，告知本轮可沿用、长期变更未成功。[写锁工具](../scripts/write_lock.py)通过系统文件锁保护每份记录。写入进程异常退出后，下一次写入会自动接管新版残留锁。`.guard` 文件会保留，存在时仍可正常写入。禁止手动删除、重命名、覆盖锁或直接编辑记录。
+
+## 旧版空锁恢复
+
+仅在脚本明确报告旧版锁、用户要求恢复且确认所有旧版写入均已停止时操作。旧版空锁没有持有者信息，不能靠文件年龄或进程列表判断。未确认时保持只读。
+
+在对应技能目录使用原脚本。偏好运行 `python scripts/preferences.py recover-lock --legacy-stopped`，游戏或建模收藏运行 `python scripts/terms.py recover-lock --legacy-stopped`。命令只处理对应记录的旧版空锁，不修改记录。返回 `recovered: true` 后用 `show` 或 `mine --names-only` 核对。仍有占用或报错时停止，不绕过锁。

@@ -1,6 +1,6 @@
 interface:
   display_name: "实施"
-  short_description: "根据已确认的目标实现功能或修复缺陷，并复验受影响的行为"
+  short_description: "按约定实现功能或修复缺陷，将改前证据和自测结果交给验证环节"
   default_prompt: "用 $implement 修复这个问题并重跑原场景。"
 policy:
   allow_implicit_invocation: false

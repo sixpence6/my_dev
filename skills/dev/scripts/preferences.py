@@ -4,6 +4,10 @@ import os
 from pathlib import Path
 import tempfile
 import sys
+from runpy import run_path
+
+
+LOCKS = run_path(str(Path(__file__).with_name("write_lock.py")))
 
 
 OPTIONS = {
@@ -32,6 +36,8 @@ def run(args):
     path = folder / "preferences.json"
     if folder.resolve() != Path.home().resolve() / folder.name:
         raise ValueError("偏好目录已重定向")
+    if args.action == "recover-lock":
+        return LOCKS["recover_lock"](path)
     original = read(path)
     if args.action == "show":
         return original
@@ -39,10 +45,7 @@ def run(args):
         raise ValueError("不支持此偏好值")
     if not original and args.action != "set":
         return {}
-    folder.mkdir(mode=0o700, exist_ok=True)
-    lock = folder / "preferences.lock"
-    lock.open("x").close()
-    try:
+    with LOCKS["write_lock"](path):
         data = read(path)
         if args.action == "clear":
             if original != data:
@@ -63,13 +66,13 @@ def run(args):
         finally:
             temp.unlink(missing_ok=True)
         return read(path)
-    finally:
-        lock.unlink()
 
 
 def main():
     parser = argparse.ArgumentParser()
     actions = parser.add_subparsers(dest="action", required=True)
+    recover = actions.add_parser("recover-lock", help="确认旧版写入已停止后恢复旧版空锁")
+    recover.add_argument("--legacy-stopped", action="store_true", required=True)
     actions.add_parser("show")
     actions.add_parser("clear")
     for action in ("set", "forget"):
@@ -83,5 +86,7 @@ def main():
 if __name__ == "__main__":
     try:
         main()
-    except (OSError, ValueError) as error:
+    except ValueError as error:
+        sys.exit(f"无法读取或保存偏好。{error}")
+    except OSError as error:
         sys.exit(f"无法读取或保存偏好，保留原记录并检查文件或并发冲突 ({type(error).__name__})")

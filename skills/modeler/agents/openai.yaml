@@ -1,0 +1,6 @@
+interface:
+  display_name: "器灵 · 3D 建模师"
+  short_description: "面向游戏与动漫做美术设计、制作并验收模型，按需和 Dev 协作"
+  default_prompt: "$modeler"
+policy:
+  allow_implicit_invocation: false

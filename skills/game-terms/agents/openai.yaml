@@ -1,0 +1,6 @@
+interface:
+  display_name: "游戏术语库"
+  short_description: "用日常描述反查游戏制作术语，辨别相近效果，收藏词条和自己的叫法"
+  default_prompt: "用 $game-terms 帮我查「阳光穿过树叶时一束一束的」叫什么，给我一句可以提给开发的需求。"
+policy:
+  allow_implicit_invocation: false
